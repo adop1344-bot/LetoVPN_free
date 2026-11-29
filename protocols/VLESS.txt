@@ -1,12 +1,15 @@
-#announce: Updated: 29.11.2026 08:20:26
+#announce: Updated: 29.11.2026 18:07:18
 #support-url: https://t.me/@why_im_gay
 #profile-update-interval: 1
 
 #profile-web-page-url: https://raw.githubusercontent.com/adop1344-bot/LetoVPN_free/main/protocols/VLESS.txt
 #profile-title: VLESS TG@LetoVPN_Free
 
-vless://7a42d986-f0b8-46e7-82cf-9516e168a613@108.159.247.2:443?security=tls&type=ws&path=%2F&host=d1aedflfr97jes.cloudfront.net&sni=d1aedflfr97jes.cloudfront.net&fp=chrome&alpn=http%2F1.1&encryption=none#🇺🇸 США t.me/letovpn_free
+vless://7a42d986-f0b8-46e7-82cf-9516e168a613@108.159.247.2:443?security=tls&type=ws&path=%2F&host=d1aedflfr97jes.cloudfront.net&sni=d1aedflfr97jes.cloudfront.net&fp=chrome&alpn=http%2F1.1&encryption=none#blacklist 🇺🇸 США t.me/letovpn_free
+vless://5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c@108.158.198.3:443?security=tls&type=ws&path=%2F&host=dkfsoyk9ju2as.cloudfront.net&sni=dkfsoyk9ju2as.cloudfront.net&fp=chrome&alpn=http%2F1.1&encryption=none#blacklist 🇺🇸 США t.me/letovpn_free
+vless://7a42d986-f0b8-46e7-82cf-9516e168a613@108.158.198.2:443?security=tls&type=ws&path=%2F&host=dkfsoyk9ju2as.cloudfront.net&sni=dkfsoyk9ju2as.cloudfront.net&fp=chrome&alpn=http%2F1.1&encryption=none#blacklist 🇺🇸 США t.me/letovpn_free
+vless://faf6b8af-e741-4ef5-b1e2-25a3f413cc8e@188.225.77.71:443?alpn=h2&encryption=none&flow=xtls-rprx-vision-udp443&fp=ios&security=tls&sni=spb2.b2ai.top&type=raw#🇷🇺 Россия t.me/letovpn_free
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.166:8443?flow=xtls-rprx-vision&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&alpn=h2&fp=firefox#🇰🇿 KZ t.me/letovpn_free
 vless://1acec266-04ee-4769-b96b-402358531dcb@172.66.40.229:8443?&security=tls&fp=chrome&sni=highspeed.sahanwickramasinghe.com&type=ws&headerType=none&host=highspeed.sahanwickramasinghe.com&path=%2F#🇸🇬 Сингапур t.me/letovpn_free
 vless://3692de53-42e6-4aed-a522-40ec355dcd2f@104.27.97.42:8443?&security=tls&fp=chrome&sni=free.sahanwickramasinghe.com&type=ws&headerType=none&host=free.sahanwickramasinghe.com&path=%2F#🇺🇸 США t.me/letovpn_free
 vless://3692de53-42e6-4aed-a522-40ec355dcd2f@104.17.70.206:8443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=free.sahanwickramasinghe.com&fp=firefox&type=ws&allowInsecure=0&sni=free.sahanwickramasinghe.com#🇺🇸 США t.me/letovpn_free
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.166:8443?flow=xtls-rprx-vision&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&alpn=h2&fp=firefox#🇰🇿 KZ t.me/letovpn_free

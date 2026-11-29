@@ -1,8 +1,12 @@
-#announce: Updated: 29.11.2026 18:07:18
+#announce: Updated: 30.11.2026 02:50:30
 #support-url: https://t.me/@why_im_gay
 #profile-update-interval: 1
 
 #profile-web-page-url: https://raw.githubusercontent.com/adop1344-bot/LetoVPN_free/main/ru.txt
 #profile-title: ru TG@LetoVPN_Free
 
-vless://faf6b8af-e741-4ef5-b1e2-25a3f413cc8e@188.225.77.71:443?alpn=h2&encryption=none&flow=xtls-rprx-vision-udp443&fp=ios&security=tls&sni=spb2.b2ai.top&type=raw#🇷🇺 Россия t.me/letovpn_free
+vless://5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c@45.67.215.178:443?encryption=none&security=tls&sni=19.baklajann.ru&fp=chrome&type=xhttp&path=/&host=19.baklajann.ru&mode=auto&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c@45.67.215.204:443?encryption=none&security=tls&sni=mama1472.baklajann.ru&fp=chrome&type=xhttp&path=/&host=mama1472.baklajann.ru&mode=auto&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@165.231.157.162:8443?security=tls&flow=xtls-rprx-vision&sni=usr-6b09ce88-api-v3.alcors.net&fp=edge#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?alpn=http%2F1.1&encryption=none&host=baza221.wba-pn.ru&path=%2F&security=tls&sni=baza221.wba-pn.ru&type=ws&fp=edge#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://c95e5004-5e09-02bc-8f97-1175e96edb3c@82.148.14.107:52006?encryption=none&flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&alpn=h2%2Chttp%2F1.1&fp=firefox&type=tcp&headerType=none#whitelist 🇷🇺 Россия t.me/letovpn_free

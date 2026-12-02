@@ -1,15 +1,12 @@
-#announce: Updated: 01.12.2026 17:00:45
+#announce: Updated: 02.12.2026 18:00:47
 #support-url: https://t.me/@why_im_gay
 #profile-update-interval: 1
 
 #profile-web-page-url: https://raw.githubusercontent.com/adop1344-bot/LetoVPN_free/main/ru.txt
 #profile-title: ru TG@LetoVPN_Free
 
-vless://d7fbdeef-5394-4d68-96b0-6a836dbcbc69@45.67.215.178:443?security=tls&type=xhttp&path=%2F&host=19.baklajann.ru&sni=19.baklajann.ru&fp=chrome&mode=auto&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A%224%22%2C%22maxConcurrency%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%220%22%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&encryption=none#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://d7fbdeef-5394-4d68-96b0-6a836dbcbc69@45.67.215.204:443?security=tls&type=xhttp&path=%2F&host=51.baklajann.ru&sni=51.baklajann.ru&fp=chrome&mode=auto&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A%224%22%2C%22maxConcurrency%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%220%22%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&encryption=none#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://ecf65acd-ea72-0002-be5f-cd23afb2722f@168.113.187.116:443?flow=xtls-rprx-vision&security=tls&sni=files.vpvi.store&type=tcp&fp=safari#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?alpn=http%2F1.1&encryption=none&host=baza221.wba-pn.ru&path=%2F&security=tls&sni=baza221.wba-pn.ru&type=ws&fp=firefox#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://90cb13ce-b7c3-459a-bc97-72de31af6006@168.113.142.223:443?security=tls&sni=90cb13ce.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=firefox#🇷🇺 Россия t.me/letovpn_free
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@165.231.157.162:8443?security=tls&flow=xtls-rprx-vision&sni=usr-6b09ce88-api-v3.alcors.net&fp=edge#🇷🇺 Россия t.me/letovpn_free
+vless://90cb13ce-b7c3-459a-bc97-72de31af6006@168.113.142.223:443?path=%2F&security=tls&sni=90cb13ce.ferrin.uk&type=xhttp&fp=edge#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://30b206c7-d2b5-4ba7-acf6-5e09b67fc602@168.113.141.115:443?alpn=h2&mode=auto&path=%2F&security=tls&sni=30b206c7.ferrin.uk&type=xhttp&fp=edge#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://fb721937-6284-0001-9cbd-c3ba2cb66b4a@5.35.89.180:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=5-35-89-180.sslip.io&type=tcp&fp=safari#🇷🇺 Россия t.me/letovpn_free
+vless://5b801d3d-c835-4ecf-a0bf-1b462e350d9e@168.113.141.127:443?type=xhttp&security=tls&sni=5b801d3d.ferrin.uk&mode=auto&fp=chrome#whitelist 🇷🇺 Россия t.me/letovpn_free
 vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443?alpn=http%2F1.1&encryption=none&insecure=0&path=%2F&security=tls&sni=baza221.wba-pn.ru&type=ws&fp=edge#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://fb721937-6284-0001-9cbd-c3ba2cb66b4a@5.35.89.180:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=5-35-89-180.sslip.io&type=tcp&fp=safari#whitelist 🇷🇺 Россия t.me/letovpn_free

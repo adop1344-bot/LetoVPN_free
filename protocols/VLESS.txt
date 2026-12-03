@@ -1,13 +1,9 @@
-#announce: Updated: 02.12.2026 18:00:47
+#announce: Updated: 03.12.2026 22:27:08
 #support-url: https://t.me/@why_im_gay
 #profile-update-interval: 1
 
 #profile-web-page-url: https://raw.githubusercontent.com/adop1344-bot/LetoVPN_free/main/protocols/VLESS.txt
 #profile-title: VLESS TG@LetoVPN_Free
 
-vless://90cb13ce-b7c3-459a-bc97-72de31af6006@168.113.142.223:443?path=%2F&security=tls&sni=90cb13ce.ferrin.uk&type=xhttp&fp=edge#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://30b206c7-d2b5-4ba7-acf6-5e09b67fc602@168.113.141.115:443?alpn=h2&mode=auto&path=%2F&security=tls&sni=30b206c7.ferrin.uk&type=xhttp&fp=edge#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443?alpn=http%2F1.1&encryption=none&insecure=0&path=%2F&security=tls&sni=baza221.wba-pn.ru&type=ws&fp=edge#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://5b801d3d-c835-4ecf-a0bf-1b462e350d9e@168.113.141.127:443?type=xhttp&security=tls&sni=5b801d3d.ferrin.uk&mode=auto&fp=chrome#whitelist 🇷🇺 Россия t.me/letovpn_free
 vless://7a42d986-f0b8-46e7-82cf-9516e168a613@108.158.198.2:443?security=tls&type=ws&path=%2F&host=dkfsoyk9ju2as.cloudfront.net&sni=dkfsoyk9ju2as.cloudfront.net&fp=chrome&alpn=http%2F1.1&encryption=none#🇺🇸 США t.me/letovpn_free
-vless://fb721937-6284-0001-9cbd-c3ba2cb66b4a@5.35.89.180:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=5-35-89-180.sslip.io&type=tcp&fp=safari#🇷🇺 Россия t.me/letovpn_free
+vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443?alpn=http%2F1.1&encryption=none&insecure=0&path=%2F&security=tls&sni=baza221.wba-pn.ru&type=ws&fp=edge#🇷🇺 Россия t.me/letovpn_free

@@ -1,5 +1,1 @@
-vless://90cb13ce-b7c3-459a-bc97-72de31af6006@168.113.142.223:443?path=%2F&security=tls&sni=90cb13ce.ferrin.uk&type=xhttp&fp=edge#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://30b206c7-d2b5-4ba7-acf6-5e09b67fc602@168.113.141.115:443?alpn=h2&mode=auto&path=%2F&security=tls&sni=30b206c7.ferrin.uk&type=xhttp&fp=edge#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://fb721937-6284-0001-9cbd-c3ba2cb66b4a@5.35.89.180:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=5-35-89-180.sslip.io&type=tcp&fp=safari#🇷🇺 Россия t.me/letovpn_free
-vless://5b801d3d-c835-4ecf-a0bf-1b462e350d9e@168.113.141.127:443?type=xhttp&security=tls&sni=5b801d3d.ferrin.uk&mode=auto&fp=chrome#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443?alpn=http%2F1.1&encryption=none&insecure=0&path=%2F&security=tls&sni=baza221.wba-pn.ru&type=ws&fp=edge#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443?alpn=http%2F1.1&encryption=none&insecure=0&path=%2F&security=tls&sni=baza221.wba-pn.ru&type=ws&fp=edge#🇷🇺 Россия t.me/letovpn_free

@@ -1,9 +1,11 @@
-#announce: Updated: 03.12.2026 22:27:08
+#announce: Updated: 04.12.2026 15:46:16
 #support-url: https://t.me/@why_im_gay
 #profile-update-interval: 1
 
 #profile-web-page-url: https://raw.githubusercontent.com/adop1344-bot/LetoVPN_free/main/protocols/VLESS.txt
 #profile-title: VLESS TG@LetoVPN_Free
 
+vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@nl.alpheratzz.org:8443?&security=tls&flow=xtls-rprx-vision&fp=firefox&alpn=h2&sni=api-v1-6b10251e.vmagnum.win&type=tcp&headerType=none&host=nl.alpheratzz.org&path=%2F#whitelist 🇺🇸 США t.me/letovpn_free
+vless://ad6d0d32-04dc-4b84-8177-60bb56df2fbb@212.233.89.105:443?alpn=h2&mode=auto&path=%2F&security=tls&sni=ad6d0d32.ferrin.uk&type=xhttp&fp=firefox#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://7d01ce6f-a998-4f16-b76f-ca42461d44f3@168.113.140.125:443?alpn=h2&mode=auto&path=%2F&security=tls&sni=7d01ce6f.ferrin.uk&type=xhttp&fp=ios#whitelist 🇷🇺 Россия t.me/letovpn_free
 vless://7a42d986-f0b8-46e7-82cf-9516e168a613@108.158.198.2:443?security=tls&type=ws&path=%2F&host=dkfsoyk9ju2as.cloudfront.net&sni=dkfsoyk9ju2as.cloudfront.net&fp=chrome&alpn=http%2F1.1&encryption=none#🇺🇸 США t.me/letovpn_free
-vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443?alpn=http%2F1.1&encryption=none&insecure=0&path=%2F&security=tls&sni=baza221.wba-pn.ru&type=ws&fp=edge#🇷🇺 Россия t.me/letovpn_free

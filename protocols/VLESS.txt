@@ -1,13 +1,11 @@
-#announce: Updated: 05.12.2026 03:44:30
+#announce: Updated: 05.12.2026 18:16:04
 #support-url: https://t.me/@why_im_gay
 #profile-update-interval: 1
 
 #profile-web-page-url: https://raw.githubusercontent.com/adop1344-bot/LetoVPN_free/main/protocols/VLESS.txt
 #profile-title: VLESS TG@LetoVPN_Free
 
-vless://ccfeb51c-4d82-498c-a35a-d5681e2e17ef@213.139.208.247:443?flow=xtls-rprx-vision&security=tls&sni=lesnoy-cherdak.duckdns.org&alpn=h2%2Chttp%2F1.1&fp=firefox#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@leviko-ru0432.shopingggg.ir:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b0f0c5e.vmagnum.win#whitelist 🇺🇸 США t.me/letovpn_free
-vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@nl.alpheratzz.org:8443?&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=api-v1-6b10251e.vmagnum.win&type=tcp&headerType=none&host=nl.alpheratzz.org&path=%2F#whitelist 🇺🇸 США t.me/letovpn_free
-vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@66.90.92.142:443?security=tls&sni=f961f022.ferrin.uk&alpn=h2&fp=safari&type=xhttp&path=%2F&mode=auto#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://7d01ce6f-a998-4f16-b76f-ca42461d44f3@168.113.140.125:443?alpn=h2&mode=auto&path=%2F&security=tls&sni=7d01ce6f.ferrin.uk&type=xhttp&fp=ios#🇷🇺 Россия t.me/letovpn_free
+vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@212.233.120.96:443?alpn=h2&encryption=none&extra=null&fp=firefox&mode=auto&path=%2F&security=tls&sni=a7db48c8.ferrin.uk&type=xhttp#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@nl.alpheratzz.org:8443?&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=api-v1-6b10251e.vmagnum.win&type=tcp&headerType=none&host=nl.alpheratzz.org&path=%2F#🇺🇸 США t.me/letovpn_free
+vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@leviko-ru0432.shopingggg.ir:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b0f0c5e.vmagnum.win#🇺🇸 США t.me/letovpn_free
 vless://7a42d986-f0b8-46e7-82cf-9516e168a613@108.158.198.2:443?security=tls&type=ws&path=%2F&host=dkfsoyk9ju2as.cloudfront.net&sni=dkfsoyk9ju2as.cloudfront.net&fp=chrome&alpn=http%2F1.1&encryption=none#🇺🇸 США t.me/letovpn_free

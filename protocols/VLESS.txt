@@ -1,11 +1,17 @@
-#announce: Updated: 05.12.2026 18:16:04
+#announce: Updated: 06.12.2026 02:57:12
 #support-url: https://t.me/@why_im_gay
 #profile-update-interval: 1
 
 #profile-web-page-url: https://raw.githubusercontent.com/adop1344-bot/LetoVPN_free/main/protocols/VLESS.txt
 #profile-title: VLESS TG@LetoVPN_Free
 
-vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@212.233.120.96:443?alpn=h2&encryption=none&extra=null&fp=firefox&mode=auto&path=%2F&security=tls&sni=a7db48c8.ferrin.uk&type=xhttp#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@nl.alpheratzz.org:8443?&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=api-v1-6b10251e.vmagnum.win&type=tcp&headerType=none&host=nl.alpheratzz.org&path=%2F#🇺🇸 США t.me/letovpn_free
-vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@leviko-ru0432.shopingggg.ir:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b0f0c5e.vmagnum.win#🇺🇸 США t.me/letovpn_free
+vless://7df34350-ff59-41a2-a5b4-cb6d335f7c0d@178.170.177.195:443?encryption=none&security=tls&sni=145.baklajann.ru&fp=chrome&type=xhttp&path=/&host=145.baklajann.ru&mode=auto#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://7df34350-ff59-41a2-a5b4-cb6d335f7c0d@45.67.215.11:443?encryption=none&security=tls&sni=mama51.baklajann.ru&fp=chrome&type=xhttp&path=/&host=mama51.baklajann.ru&mode=auto#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://7df34350-ff59-41a2-a5b4-cb6d335f7c0d@178.170.177.115:443?encryption=none&security=tls&sni=145.baklajann.ru&fp=chrome&type=xhttp&path=/&host=145.baklajann.ru&mode=auto#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://7df34350-ff59-41a2-a5b4-cb6d335f7c0d@45.67.215.217:443?encryption=none&security=tls&sni=mama544.baklajann.ru&fp=chrome&type=xhttp&path=/&host=mama544.baklajann.ru&mode=auto#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://7df34350-ff59-41a2-a5b4-cb6d335f7c0d@178.170.177.213:443?encryption=none&security=tls&sni=mama120.baklajann.ru&fp=chrome&type=xhttp&path=/&host=mama120.baklajann.ru&mode=auto#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?alpn=http%2F1.1&encryption=none&fp=ios&path=%2F&security=tls&sni=baza221.wba-pn.ru&type=ws#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@leviko-ru0432.shopingggg.ir:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b0f0c5e.vmagnum.win#whitelist 🇺🇸 США t.me/letovpn_free
+vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@nl.alpheratzz.org:8443?&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=api-v1-6b10251e.vmagnum.win&type=tcp&headerType=none&host=nl.alpheratzz.org&path=%2F#whitelist 🇺🇸 США t.me/letovpn_free
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.24.9.103:2083?encryption=none&security=tls&sni=site.check-looks.space&type=ws&path=%2F&host=site.check-looks.space#blacklist 🇺🇸 США t.me/letovpn_free
 vless://7a42d986-f0b8-46e7-82cf-9516e168a613@108.158.198.2:443?security=tls&type=ws&path=%2F&host=dkfsoyk9ju2as.cloudfront.net&sni=dkfsoyk9ju2as.cloudfront.net&fp=chrome&alpn=http%2F1.1&encryption=none#🇺🇸 США t.me/letovpn_free

@@ -1,1 +1,6 @@
-vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@212.233.120.96:443?alpn=h2&encryption=none&extra=null&fp=firefox&mode=auto&path=%2F&security=tls&sni=a7db48c8.ferrin.uk&type=xhttp#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://7df34350-ff59-41a2-a5b4-cb6d335f7c0d@178.170.177.195:443?encryption=none&security=tls&sni=145.baklajann.ru&fp=chrome&type=xhttp&path=/&host=145.baklajann.ru&mode=auto#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://7df34350-ff59-41a2-a5b4-cb6d335f7c0d@45.67.215.11:443?encryption=none&security=tls&sni=mama51.baklajann.ru&fp=chrome&type=xhttp&path=/&host=mama51.baklajann.ru&mode=auto#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://7df34350-ff59-41a2-a5b4-cb6d335f7c0d@178.170.177.115:443?encryption=none&security=tls&sni=145.baklajann.ru&fp=chrome&type=xhttp&path=/&host=145.baklajann.ru&mode=auto#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://7df34350-ff59-41a2-a5b4-cb6d335f7c0d@178.170.177.213:443?encryption=none&security=tls&sni=mama120.baklajann.ru&fp=chrome&type=xhttp&path=/&host=mama120.baklajann.ru&mode=auto#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://7df34350-ff59-41a2-a5b4-cb6d335f7c0d@45.67.215.217:443?encryption=none&security=tls&sni=mama544.baklajann.ru&fp=chrome&type=xhttp&path=/&host=mama544.baklajann.ru&mode=auto#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?alpn=http%2F1.1&encryption=none&fp=ios&path=%2F&security=tls&sni=baza221.wba-pn.ru&type=ws#whitelist 🇷🇺 Россия t.me/letovpn_free

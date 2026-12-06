@@ -1,12 +1,8 @@
-#announce: Updated: 06.12.2026 08:38:47
+#announce: Updated: 06.12.2026 18:16:36
 #support-url: https://t.me/@why_im_gay
 #profile-update-interval: 1
 
 #profile-web-page-url: https://raw.githubusercontent.com/adop1344-bot/LetoVPN_free/main/ru.txt
 #profile-title: ru TG@LetoVPN_Free
 
-vless://7df34350-ff59-41a2-a5b4-cb6d335f7c0d@178.170.177.115:443?encryption=none&security=tls&sni=145.baklajann.ru&fp=chrome&type=xhttp&path=/&host=145.baklajann.ru&mode=auto#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://7df34350-ff59-41a2-a5b4-cb6d335f7c0d@178.170.177.195:443?encryption=none&security=tls&sni=145.baklajann.ru&fp=chrome&type=xhttp&path=/&host=145.baklajann.ru&mode=auto#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://7df34350-ff59-41a2-a5b4-cb6d335f7c0d@45.67.215.11:443?encryption=none&security=tls&sni=mama51.baklajann.ru&fp=chrome&type=xhttp&path=/&host=mama51.baklajann.ru&mode=auto#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://7df34350-ff59-41a2-a5b4-cb6d335f7c0d@178.170.177.213:443?encryption=none&security=tls&sni=mama120.baklajann.ru&fp=chrome&type=xhttp&path=/&host=mama120.baklajann.ru&mode=auto#🇷🇺 Россия t.me/letovpn_free
-vless://7df34350-ff59-41a2-a5b4-cb6d335f7c0d@45.67.215.217:443?encryption=none&security=tls&sni=mama544.baklajann.ru&fp=chrome&type=xhttp&path=/&host=mama544.baklajann.ru&mode=auto#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://3b66647d-5d84-4707-83fc-d0a8d2caf64e@188.225.58.244:443?alpn=h2&encryption=none&flow=xtls-rprx-vision&fp=edge&security=tls&sni=judicial.onlinevsega.com&type=raw#🇷🇺 Россия t.me/letovpn_free

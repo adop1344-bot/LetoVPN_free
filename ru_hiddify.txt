@@ -1,3 +1,1 @@
-vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?alpn=http%2F1.1&encryption=none&fp=ios&path=%2F&security=tls&sni=baza221.wba-pn.ru&type=ws#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443?alpn=http%2F1.1&encryption=none&fp=edge&path=%2F&security=tls&sni=baza221.wba-pn.ru&type=ws#whitelist 🇷🇺 Россия t.me/letovpn_free
-trojan://5GLNLmNZFM@159.194.246.98:2095?security=tls&fp=ios&sni=159.194.246.98&alpn=h2#🇷🇺 Россия t.me/letovpn_free
+vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443?alpn=http%2F1.1&encryption=none&fp=edge&path=%2F&security=tls&sni=baza221.wba-pn.ru&type=ws#🇷🇺 Россия t.me/letovpn_free

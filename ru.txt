@@ -1,12 +1,10 @@
-#announce: Updated: 07.12.2026 03:03:13
+#announce: Updated: 07.12.2026 09:01:26
 #support-url: https://t.me/@why_im_gay
 #profile-update-interval: 1
 
 #profile-web-page-url: https://raw.githubusercontent.com/adop1344-bot/LetoVPN_free/main/ru.txt
 #profile-title: ru TG@LetoVPN_Free
 
-vless://151c6952-3285-4e29-9c8f-88e4c9b8eb5b@178.170.177.213:443?security=tls&type=xhttp&path=%2F&host=mama120.baklajann.ru&mode=auto&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&sni=mama120.baklajann.ru&fp=chrome&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://151c6952-3285-4e29-9c8f-88e4c9b8eb5b@178.170.177.115:443?security=tls&type=xhttp&path=%2F&host=145.baklajann.ru&mode=auto&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&sni=145.baklajann.ru&fp=chrome&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://151c6952-3285-4e29-9c8f-88e4c9b8eb5b@45.67.215.217:443?security=tls&type=xhttp&path=%2F&host=mama544.baklajann.ru&mode=auto&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&sni=mama544.baklajann.ru&fp=chrome&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://151c6952-3285-4e29-9c8f-88e4c9b8eb5b@178.170.177.195:443?security=tls&type=xhttp&path=%2F&host=145.baklajann.ru&mode=auto&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&sni=145.baklajann.ru&fp=chrome&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://06adca5b-8767-4f71-998d-e67659526060@89.208.211.44:443?security=tls&sni=06adca5b.ferrin.uk&alpn=h2&fp=firefox&type=xhttp&path=%2F&mode=auto#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?alpn=http%2F1.1&encryption=none&fp=ios&path=%2F&security=tls&sni=baza221.wba-pn.ru&type=ws#whitelist 🇷🇺 Россия t.me/letovpn_free
+vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443?alpn=http%2F1.1&encryption=none&fp=edge&path=%2F&security=tls&sni=baza221.wba-pn.ru&type=ws#whitelist 🇷🇺 Россия t.me/letovpn_free
+trojan://5GLNLmNZFM@159.194.246.98:2095?security=tls&fp=ios&sni=159.194.246.98&alpn=h2#🇷🇺 Россия t.me/letovpn_free

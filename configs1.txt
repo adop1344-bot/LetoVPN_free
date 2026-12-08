@@ -1,17 +1,16 @@
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?encryption=none&security=tls&sni=hy.cksurge.ir&type=tcp#🇫🇮 Финляндия t.me/letovpn_free
 vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@138.124.121.153:443?flow=xtls-rprx-vision&security=tls&sni=img.photostockhub.online&alpn=http%2F1.1&fp=firefox#🇫🇮 Финляндия t.me/letovpn_free
-vless://656823aa-f266-4698-b462-1c7d68076d14@presstv.com:443?security=tls&type=ws&path=%2F&host=d3cpw53jfl2hkb.cloudfront.net&sni=d3cpw53jfl2hkb.cloudfront.net&fp=chrome&encryption=none#🇺🇸 США t.me/letovpn_free
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.67.74.177:2083?security=tls&type=ws&host=site.check-looks.space&sni=site.check-looks.space&fp=chrome#🇺🇸 США t.me/letovpn_free
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@162.159.152.118:2083?encryption=none&host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws&fp=firefox#blacklist 🇺🇸 США t.me/letovpn_free
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.24.9.103:2083?encryption=none&security=tls&sni=site.check-looks.space&type=ws&path=%2F&host=site.check-looks.space#blacklist 🇺🇸 США t.me/letovpn_free
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.43:2083?encryption=none&host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws&fp=ios#🇺🇸 США t.me/letovpn_free
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.26.14.111:2083?encryption=none&security=tls&sni=site.check-looks.space&type=ws&path=%2F&host=site.check-looks.space#🇺🇸 США t.me/letovpn_free
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.24.9.103:2083?encryption=none&security=tls&sni=site.check-looks.space&type=ws&path=%2F&host=site.check-looks.space#🇺🇸 США t.me/letovpn_free
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@162.159.152.118:2083?encryption=none&host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws&fp=firefox#🇺🇸 США t.me/letovpn_free
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.145:2083?encryption=none&host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws&fp=edge#🇺🇸 США t.me/letovpn_free
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.67.74.177:2083?security=tls&type=ws&host=site.check-looks.space&sni=site.check-looks.space&fp=chrome#🇺🇸 США t.me/letovpn_free
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.13:2083?encryption=none&host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws&fp=ios#🇺🇸 США t.me/letovpn_free
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.26.14.111:2083?encryption=none&security=tls&sni=site.check-looks.space&type=ws&path=%2F&host=site.check-looks.space#🇺🇸 США t.me/letovpn_free
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.43:2083?encryption=none&security=tls&sni=site.check-looks.space&type=ws&path=%2F&host=site.check-looks.space#blacklist 🇺🇸 США t.me/letovpn_free
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.205:2083?encryption=none&host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws&fp=edge#blacklist 🇺🇸 США t.me/letovpn_free
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.13:2083?encryption=none&host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws&fp=ios#blacklist 🇺🇸 США t.me/letovpn_free
 vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@api.ferrin.uk:443?encryption=none&type=xhttp&security=tls&alpn=h2&fp=firefox&sni=96c7d0b7.ferrin.uk&path=%2Ffr&mode=stream-one&extra=%7B%22xmux%22%3A%7B%22hMaxReusableSecs%22%3A%221140-1260%22%2C%22maxConnections%22%3A3%7D%7D#🇬🇧 Великобритания t.me/letovpn_free
-vless://1495e183-791c-4d1a-b01d-5d0c3ba02e4a@143.246.199.181:443?flow=xtls-rprx-vision&security=tls&sni=sw9e.yndx-game.com&alpn=h2%2Chttp%2F1.1&fp=firefox#blacklist 🇸🇪 Швеция t.me/letovpn_free
+vless://326145ce-3a76-410d-9c40-6b1e0efcc3e8@kfz.enzonic.dev:443?path=%2F&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=kfz.enzonic.dev#blacklist 🇫🇷 Франция t.me/letovpn_free
 vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@217.60.25.67:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=docs.mediadocs.online#🇵🇱 Польша t.me/letovpn_free
-vless://81307067-a97f-426b-a777-568bbd9204eb@83.141.70.194:443?flow=xtls-rprx-vision&security=tls&sni=0igt8445.nexprox.tech&alpn=http%2F1.1&fp=firefox#blacklist 🇮🇪 Ирландия t.me/letovpn_free
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?flow=xtls-rprx-vision-udp443&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=edge#🇰🇿 KZ t.me/letovpn_free
+vmess://eyJhZGQiOiIxNTYuMjQ1LjIzMi4yMzkiLCJhaWQiOiIwIiwiaG9zdCI6IiIsImlkIjoiYjE1ZTQ4MWQtMTdlNC00MWE4LTg0YzItMjNkNGYwNTE0ZDlhIiwibmV0Ijoid3MiLCJwYXRoIjoiXC8iLCJwb3J0IjoiMzUwNDMiLCJwcyI6Ilx1ZDgzY1x1ZGRlZFx1ZDgzY1x1ZGRmMFtvcGVucHJveHlsaXN0LmNvbV0gdm1lc3MtSEsiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=#🇭🇰 Гонконг t.me/letovpn_free
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.229:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#🇰🇿 KZ t.me/letovpn_free
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?flow=xtls-rprx-vision-udp443&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=edge#🇰🇿 KZ t.me/letovpn_free

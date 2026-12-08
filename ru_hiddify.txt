@@ -1,1 +1,0 @@
-vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443?alpn=http%2F1.1&encryption=none&fp=edge&path=%2F&security=tls&sni=baza221.wba-pn.ru&type=ws#🇷🇺 Россия t.me/letovpn_free

@@ -1,9 +1,7 @@
-#announce: Updated: 10.12.2026 05:23:44
+#announce: Updated: 11.12.2026 01:03:19
 #support-url: https://t.me/@why_im_gay
 #profile-update-interval: 1
 
 #profile-web-page-url: https://raw.githubusercontent.com/adop1344-bot/LetoVPN_free/main/ru.txt
 #profile-title: ru TG@LetoVPN_Free
 
-vless://198250d6-999c-419e-911b-2fd397f66c1a@178.170.177.61:443?encryption=none&type=xhttp&security=tls&sni=mama542.baklajann.ru&alpn=h3%2Ch2%2Chttp%2F1.1&path=%2F&host=mama542.baklajann.ru&mode=auto&fp=chrome#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://198250d6-999c-419e-911b-2fd397f66c1a@178.170.177.238:443?encryption=none&security=tls&sni=mama542.baklajann.ru&type=xhttp&path=%2F&host=mama542.baklajann.ru&mode=auto&fp=chrome#whitelist 🇷🇺 Россия t.me/letovpn_free

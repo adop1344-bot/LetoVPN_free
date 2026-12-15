@@ -1,14 +1,13 @@
-#announce: Updated: 14.12.2026 15:13:29
+#announce: Updated: 15.12.2026 16:50:39
 #support-url: https://t.me/@why_im_gay
 #profile-update-interval: 1
 
 #profile-web-page-url: https://raw.githubusercontent.com/adop1344-bot/LetoVPN_free/main/protocols/VLESS.txt
 #profile-title: VLESS TG@LetoVPN_Free
 
-vless://1feb9d3a-be9a-4bcf-a336-10078caf75ec@168.113.128.68:20107?flow=xtls-rprx-vision&security=tls&sni=giantbarrel.net&alpn=h2%2Chttp%2F1.1&fp=firefox#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://ebc5571a-201c-4598-a126-484dc4e8a351@178.170.177.61:443?security=tls&type=xhttp&path=%2F&host=51.baklajann.ru&mode=auto&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&sni=51.baklajann.ru&fp=chrome&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://ebc5571a-201c-4598-a126-484dc4e8a351@178.170.177.238:443?security=tls&type=xhttp&path=%2F&host=mama542.baklajann.ru&mode=auto&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&sni=mama542.baklajann.ru&fp=chrome&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@api.ferrin.uk:443?type=xhttp&security=tls&sni=96c7d0b7.ferrin.uk&alpn=h2#🇬🇧 Великобритания t.me/letovpn_free
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?flow=xtls-rprx-vision-udp443&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=firefox#blacklist 🇰🇿 KZ t.me/letovpn_free
+vless://5524a128-0265-49bb-9e9f-98d2b226b7bb@165.231.104.218:8443?alpn=h2&flow=xtls-rprx-vision&security=tls&sni=api-v2.adhara.gripe&type=tcp#blacklist 🇳🇱 Нидерланды t.me/letovpn_free
+vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@api.ferrin.uk:443?type=xhttp&security=tls&path=/fr&sni=96c7d0b7.ferrin.uk&fp=firefox#🇬🇧 Великобритания t.me/letovpn_free
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?encryption=none&security=tls&sni=hy.cksurge.ir&type=tcp#🇫🇮 Финляндия t.me/letovpn_free
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@45.131.4.255:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=chrome&type=ws&path=%2F&host=site.check-looks.space#🇳🇱 Нидерланды t.me/letovpn_free
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.3.81:2083?type=ws&security=tls&sni=site.check-looks.space&host=site.check-looks.space&fp=firefox#🇺🇸 США t.me/letovpn_free

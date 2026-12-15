@@ -1,10 +1,7 @@
-#announce: Updated: 14.12.2026 15:13:29
+#announce: Updated: 15.12.2026 16:50:39
 #support-url: https://t.me/@why_im_gay
 #profile-update-interval: 1
 
 #profile-web-page-url: https://raw.githubusercontent.com/adop1344-bot/LetoVPN_free/main/ru.txt
 #profile-title: ru TG@LetoVPN_Free
 
-vless://ebc5571a-201c-4598-a126-484dc4e8a351@178.170.177.61:443?security=tls&type=xhttp&path=%2F&host=51.baklajann.ru&mode=auto&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&sni=51.baklajann.ru&fp=chrome&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://ebc5571a-201c-4598-a126-484dc4e8a351@178.170.177.238:443?security=tls&type=xhttp&path=%2F&host=mama542.baklajann.ru&mode=auto&extra=%7B%22mode%22%3A%22packet-up%22%2C%22path%22%3A%22%2F%22%2C%22xmux%22%3A%7B%22maxConnections%22%3A4%2C%22maxConcurrency%22%3A0%2C%22cMaxReuseTimes%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22hKeepAlivePeriod%22%3A0%7D%7D&sni=mama542.baklajann.ru&fp=chrome&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none#whitelist 🇷🇺 Россия t.me/letovpn_free
-vless://1feb9d3a-be9a-4bcf-a336-10078caf75ec@168.113.128.68:20107?flow=xtls-rprx-vision&security=tls&sni=giantbarrel.net&alpn=h2%2Chttp%2F1.1&fp=firefox#whitelist 🇷🇺 Россия t.me/letovpn_free

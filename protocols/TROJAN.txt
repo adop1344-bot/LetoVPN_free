@@ -1,8 +1,8 @@
-#announce: Updated: 16.12.2026 23:54:35
+#announce: Updated: 17.12.2026 07:33:25
 #support-url: https://t.me/@why_im_gay
 #profile-update-interval: 1
 
 #profile-web-page-url: https://raw.githubusercontent.com/adop1344-bot/LetoVPN_free/main/protocols/TROJAN.txt
 #profile-title: TROJAN TG@LetoVPN_Free
 
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?type=tcp&security=tls&sni=hk.catxstar.com&fp=chrome&alpn=h2%2Chttp%2F1.1#blacklist 🇩🇪 Германия t.me/letovpn_free
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?type=tcp&security=tls&sni=hk.catxstar.com&fp=chrome&alpn=h2%2Chttp%2F1.1#🇩🇪 Германия t.me/letovpn_free

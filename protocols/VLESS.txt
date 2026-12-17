@@ -1,10 +1,16 @@
-#announce: Updated: 16.12.2026 23:54:35
+#announce: Updated: 17.12.2026 07:33:25
 #support-url: https://t.me/@why_im_gay
 #profile-update-interval: 1
 
 #profile-web-page-url: https://raw.githubusercontent.com/adop1344-bot/LetoVPN_free/main/protocols/VLESS.txt
 #profile-title: VLESS TG@LetoVPN_Free
 
-vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?encryption=none&security=tls&sni=hy.cksurge.ir&type=tcp#🇫🇮 Финляндия t.me/letovpn_free
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.16.117.43:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=qq&type=ws&host=site.check-looks.space&path=%2F#blacklist 🇺🇸 США t.me/letovpn_free
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.16.7.70:2083?host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws&fp=android#blacklist 🇺🇸 США t.me/letovpn_free
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.145:2083?encryption=none&security=tls&sni=site.check-looks.space&type=ws&host=site.check-looks.space&path=%2F#blacklist 🇺🇸 США t.me/letovpn_free
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.205:2083?security=tls&type=ws&host=site.check-looks.space&sni=site.check-looks.space&fp=chrome#blacklist 🇺🇸 США t.me/letovpn_free
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.157.48:2083?host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws#blacklist 🇺🇸 США t.me/letovpn_free
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.67.74.177:2083?security=tls&type=ws&host=site.check-looks.space&sni=site.check-looks.space&fp=qq#blacklist 🇺🇸 США t.me/letovpn_free
+vless://72bbc413-5e5a-4ccc-900e-6be220b0de03@84.32.215.106:443?type=tcp&security=tls&encryption=none&flow=xtls-rprx-vision&sni=app.streamru19.net&fp=firefox#blacklist 🇱🇹 Литва t.me/letovpn_free
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@45.131.4.255:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=chrome&type=ws&path=%2F&host=site.check-looks.space#🇳🇱 Нидерланды t.me/letovpn_free
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.205:2083?encryption=none&host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws&fp=edge#🇺🇸 США t.me/letovpn_free
+vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?encryption=none&security=tls&sni=hy.cksurge.ir&type=tcp#🇫🇮 Финляндия t.me/letovpn_free

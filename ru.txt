@@ -1,7 +1,8 @@
-#announce: Updated: 20.12.2026 00:00:56
+#announce: Updated: 20.12.2026 06:30:55
 #support-url: https://t.me/@why_im_gay
 #profile-update-interval: 1
 
 #profile-web-page-url: https://raw.githubusercontent.com/adop1344-bot/LetoVPN_free/main/ru.txt
 #profile-title: ru TG@LetoVPN_Free
 
+vless://4cd74765-5df7-40e9-b5ce-6e37151bea83@45.84.224.205:8443?security=tls&sni=45.84.224.205&alpn=h2&fp=qq#whitelist 🇷🇺 Россия t.me/letovpn_free

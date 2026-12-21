@@ -1,4 +1,4 @@
-#announce: Updated: 21.12.2026 00:12:40
+#announce: Updated: 21.12.2026 06:52:58
 #support-url: https://t.me/@why_im_gay
 #profile-update-interval: 1
 
@@ -6,6 +6,5 @@
 #profile-title: VLESS TG@LetoVPN_Free
 
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws#blacklist 🇺🇸 США t.me/letovpn_free
-vless://7b7eb5c3-dc0c-4001-ac34-1aabea0cbe30@5.75.219.30:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=rcnlhy.qevdul.ir#🇩🇪 Германия t.me/letovpn_free
-vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?encryption=none&security=tls&sni=hy.cksurge.ir&type=tcp#🇫🇮 Финляндия t.me/letovpn_free
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#🇺🇸 США t.me/letovpn_free
+vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?encryption=none&security=tls&sni=hy.cksurge.ir&type=tcp#🇫🇮 Финляндия t.me/letovpn_free
